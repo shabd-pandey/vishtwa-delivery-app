@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Vishtwa — Food &amp; groceries</title>
+  <meta name="description" content="Vishtwa is a food and grocery delivery app with Wish Box free delivery, bakery, meals and fast food." />
+  <meta name="theme-color" content="#FCF8F1" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <main class="page" id="main">
+      <h1 class="sr-only">Vishtwa food and groceries</h1>
+
+      <header class="header">
+        <div class="brand" aria-label="Vishtwa">
+          <span class="brand-name">Vishtwa</span>
+          <span class="brand-sub">Food &amp; groceries</span>
+        </div>
+        <button class="location" id="locationBtn" data-action="panel" data-panel="Delivery location" type="button">
+          <span class="location-pin" id="pinIcon"></span>
+          <span class="location-text">
+            <span class="location-label">Deliver to</span>
+            <span class="location-value" id="locationValue"></span>
+          </span>
+          <span class="location-chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="header-actions">
+          <button class="icon-btn" data-action="nav" data-page="Notifications" aria-label="Open notifications" type="button">
+            <span id="bellIcon"></span><span class="dot-indicator"></span>
+          </button>
+          <button class="icon-btn" id="cartBtn" data-action="panel" data-panel="My bag" aria-label="Open cart, 0 items" type="button">
+            <span id="bagIcon"></span><span class="count-badge" id="cartBadge" hidden>0</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="search" id="searchBar">
+        <span id="searchIcon"></span>
+        <input id="searchInput" type="search" autocomplete="off" aria-label="Search food" placeholder="Search for samosa, chai and more" />
+        <button class="mic-btn" data-action="voice" aria-label="Voice search information" type="button"><span id="micIcon"></span></button>
+      </div>
+
+      <div id="view"></div>
+    </main>
+
+    <div id="cartBar"></div>
+    <nav class="bottom-nav" id="bottomNav" aria-label="Main navigation"></nav>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <div id="panelRoot"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
